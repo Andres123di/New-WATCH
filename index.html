@@ -1,0 +1,1031 @@
+<!-- ... existing code ... -->
+      <!-- Enlaces de navegación desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
+        <a href="#como-funciona" class="hover:text-med-cyanLight transition">Cómo Funciona</a>
+        <a href="#riesgos-prevencion" class="hover:text-med-cyanLight transition">Riesgos sin Prevención</a>
+        <a href="#galeria" class="hover:text-med-cyanLight transition">Diseño y Vistas</a>
+        <a href="#comprar" class="hover:text-med-cyanLight transition">Tienda</a>
+        <a href="#resenas" class="hover:text-med-cyanLight transition">Reseñas (4.9★)</a>
+      </nav>
+
+      <!-- Acciones: Usuario/Sesión, Carrito y Comprar -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <!-- Contenedor dinámico de Autenticación (Botones Login/Registro o Perfil conectado) -->
+        <div id="auth-nav-container" class="flex items-center gap-2">
+          <button onclick="openAuthModal('login')" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-200 hover:bg-slate-800 border border-slate-700/80 transition">
+            Iniciar Sesión
+          </button>
+          <button onclick="openAuthModal('register')" class="hidden sm:inline-flex px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 hover:bg-slate-700 text-med-cyanLight border border-cyan-500/30 transition">
+            Registrarse
+          </button>
+        </div>
+
+        <button onclick="openCartModal()" class="relative p-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 transition" title="Ver carrito de compra">
+          <i class="fa-solid fa-bag-shopping text-base"></i>
+          <span id="nav-cart-badge" class="hidden absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-med-cyan text-med-dark font-mono font-bold text-[11px] flex items-center justify-center">0</span>
+        </button>
+        <a href="#comprar" class="hidden md:inline-flex bg-gradient-to-r from-med-cyan to-blue-500 hover:from-med-cyanLight hover:to-blue-400 text-med-dark font-extrabold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-xl shadow-glow-cyan transition">
+          Comprar Ahora
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (DARK BIOMÉDICO DE ALTA GAMA) ==================== -->
+<!-- ... existing code ... -->
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <div class="bg-slate-800/80 p-3 rounded-xl">
+              <span class="text-[10px] text-slate-400 uppercase block">Lectura Clave</span>
+              <span class="font-mono font-bold text-sm text-med-cyanLight">${item.metrics.primary}</span>
+            </div>
+            <div class="bg-slate-800/80 p-3 rounded-xl">
+              <span class="text-[10px] text-slate-400 uppercase block">Sensor Principal</span>
+              <span class="font-mono font-bold text-sm text-med-emerald">${item.metrics.secondary}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectCondition(id) {
+      activeConditionId = id;
+      renderConditionSimulator();
+    }
+  </script>
+
+  <!-- ==================== NUEVA SECCIÓN: RIESGOS DE NO TENER PREVENCIÓN EN TU SALUD ==================== -->
+  <section id="riesgos-prevencion" class="py-16 sm:py-24 bg-gradient-to-b from-slate-50 via-rose-50/30 to-slate-50 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabecera de Concienciación Preventiva -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-rose-100 text-rose-800 font-bold text-xs uppercase tracking-wider">
+          <i class="fa-solid fa-triangle-exclamation"></i> Salud Preventiva vs. Reactiva
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Los riesgos reales de <span class="text-rose-600">no monitorear</span> tu salud a tiempo
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Muchas patologías cardiovasculares, respiratorias y metabólicas evolucionan de forma silenciosa durante meses o años. Esperar a sentir dolor o malestar grave suele significar llegar tarde.
+        </p>
+      </div>
+
+      <!-- 4 Tarjetas de Riesgos Clínicos Silenciosos -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+        
+        <!-- Riesgo 1 -->
+        <div class="bg-white rounded-3xl p-6 border border-rose-200/70 shadow-premium hover:border-rose-400 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-heart-crack"></i>
+              </div>
+              <span class="font-mono text-xs font-bold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full">Riesgo x5 Ictus</span>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Arritmias Silenciosas y Fibrilación Auricular</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Hasta el <strong>30% de las fibrilaciones auriculares no presentan síntomas</strong> evidentes en sus primeras fases. Sin control continuo del ritmo cardíaco, se multiplica por cinco el riesgo de sufrir un accidente cerebrovascular (ictus) o insuficiencia cardíaca.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-rose-700">
+            <i class="fa-solid fa-shield-heart mr-1"></i> Detección ECG preventiva en 30 segundos
+          </div>
+        </div>
+
+        <!-- Riesgo 2 -->
+        <div class="bg-white rounded-3xl p-6 border border-amber-200/70 shadow-premium hover:border-amber-400 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-lungs-virus"></i>
+              </div>
+              <span class="font-mono text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-full">Hipoxia Oculta</span>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Apnea del Sueño y Desaturación Nocturna</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Las caídas repetidas de oxígeno ($\text{SpO}_2$) mientras duermes pasan desapercibidas, pero someten al corazón y al cerebro a un estrés extremo cada noche, provocando hipertensión resistente, fatiga crónica y deterioro cognitivo.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-amber-700">
+            <i class="fa-solid fa-moon mr-1"></i> Oximetría continua segundo a segundo
+          </div>
+        </div>
+
+        <!-- Riesgo 3 -->
+        <div class="bg-white rounded-3xl p-6 border border-orange-200/70 shadow-premium hover:border-orange-400 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-temperature-high"></i>
+              </div>
+              <span class="font-mono text-xs font-bold text-orange-700 bg-orange-50 px-2.5 py-1 rounded-full">Detección Tardía</span>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Infecciones e Inflamación sin Aviso Previo</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Cuando notas fiebre alta o malestar severo, el proceso inflamatorio lleva horas o días avanzando. Ignorar el aumento silencioso del pulso en reposo y de la temperatura dérmica retrasa el reposo y la consulta médica oportuna.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-orange-700">
+            <i class="fa-solid fa-bell mr-1"></i> Alerta térmica hasta 48h antes
+          </div>
+        </div>
+
+        <!-- Riesgo 4 -->
+        <div class="bg-white rounded-3xl p-6 border border-indigo-200/70 shadow-premium hover:border-indigo-400 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <span class="font-mono text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-full">Sobrecarga</span>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Estrés Crónico y Agotamiento Autonómico</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Vivir en alerta constante mantiene disparado el cortisol y suprime la variabilidad de frecuencia cardíaca (VFC), debilitando el sistema inmunitario y elevando el riesgo cardiovascular a mediano plazo.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-indigo-700">
+            <i class="fa-solid fa-chart-line mr-1"></i> Seguimiento diario de recuperación VFC
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Comparativa Interactiva: Sin Prevención vs. Con Prevención Continua -->
+      <div class="bg-med-dark text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-slate-800">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-med-cyanLight">Comparativa de Impacto Clínico</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">¿Qué cambia cuando pasas de reaccionar a prevenir?</h3>
+          </div>
+          <div class="inline-flex bg-slate-900 p-1.5 rounded-2xl border border-slate-800 self-start md:self-auto">
+            <button onclick="setPreventionCompare('without')" id="btn-comp-without" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-500 text-white transition">
+              ⚠️ Sin Prevención
+            </button>
+            <button onclick="setPreventionCompare('with')" id="btn-comp-with" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition">
+              🛡️ Con Medic WATCH
+            </button>
+          </div>
+        </div>
+
+        <div id="prevention-compare-panel" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-6">
+          <!-- Renderizado dinámico por JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== GALERÍA E IMÁGENES ILUSTRATIVAS DEL PRODUCTO ==================== -->
+<!-- ... existing code ... -->
+  <!-- ==================== MODAL DE CARRITO Y COMPRA RÁPIDA ==================== -->
+  <div id="cart-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div id="cart-modal-content" class="bg-white rounded-3xl w-full max-w-lg max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+      <!-- Contenido dinámico del carrito / checkout -->
+    </div>
+  </div>
+
+  <!-- ==================== MODAL DE INICIO DE SESIÓN, REGISTRO Y PERFIL DE USUARIO ==================== -->
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div id="auth-modal-content" class="bg-white rounded-3xl w-full max-w-lg max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+      <!-- Contenido dinámico de Login / Registro / Historial de Pedidos -->
+    </div>
+  </div>
+
+  <!-- ==================== NOTIFICACIÓN TOAST ==================== -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== JAVASCRIPT INTERACTIVO + BASE DE DATOS PERSISTENTE ==================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, getDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    /* ============================================================================
+       CAPA DE BASE DE DATOS PERSISTENTE (CLOUD FIRESTORE + RESPALDO LOCAL SINCRONIZADO)
+       Guarda usuarios registrados, sesión activa, carrito por usuario, pedidos y reseñas.
+    ============================================================================ */
+    const DB_STORAGE_KEY = 'medic_watch_db_v2';
+    let cloudDb = null;
+    let cloudAuth = null;
+    let cloudAppId = typeof __app_id !== 'undefined' ? __app_id : 'medic-watch-app';
+    let cloudReady = false;
+
+    function getLocalDB() {
+      try {
+        const raw = localStorage.getItem(DB_STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return {
+        users: [],
+        currentUserEmail: null,
+        cartsByUser: {},     // { [emailOrGuest]: [items] }
+        ordersByUser: {},    // { [email]: [orders] }
+        customReviews: []
+      };
+    }
+
+    function saveLocalDB(dbState) {
+      try {
+        localStorage.setItem(DB_STORAGE_KEY, JSON.stringify(dbState));
+      } catch (e) {}
+    }
+
+    async function initCloudDatabase() {
+      try {
+        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+          const firebaseConfig = JSON.parse(__firebase_config);
+          const app = initializeApp(firebaseConfig);
+          cloudAuth = getAuth(app);
+          cloudDb = getFirestore(app);
+
+          if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+            await signInWithCustomToken(cloudAuth, __initial_auth_token);
+          } else {
+            await signInAnonymously(cloudAuth);
+          }
+          cloudReady = true;
+
+          // Sincronizar reseñas públicas en tiempo real si existen en la nube
+          const reviewsCol = collection(cloudDb, 'artifacts', cloudAppId, 'public', 'data', 'reviews');
+          onSnapshot(reviewsCol, (snapshot) => {
+            const cloudReviews = [];
+            snapshot.forEach(docSnap => cloudReviews.push(docSnap.data()));
+            if (cloudReviews.length > 0 && window.mergeCloudReviews) {
+              window.mergeCloudReviews(cloudReviews);
+            }
+          }, (err) => console.warn('Sync reseñas:', err));
+        }
+      } catch (err) {
+        console.warn('Modo base de datos local activo:', err);
+      }
+    }
+
+    async function syncUserRecordToCloud(userObj, cartList, ordersList) {
+      if (!cloudReady || !cloudDb || !cloudAuth?.currentUser || !userObj?.email) return;
+      try {
+        const safeKey = userObj.email.replace(/[^a-zA-Z0-9]/g, '_');
+        const ref = doc(cloudDb, 'artifacts', cloudAppId, 'public', 'data', 'user_profiles', safeKey);
+        await setDoc(ref, {
+          name: userObj.name,
+          email: userObj.email,
+          healthProfile: userObj.healthProfile || 'Prevención General',
+          cart: JSON.stringify(cartList || []),
+          orders: JSON.stringify(ordersList || []),
+          updatedAt: Date.now()
+        }, { merge: true });
+      } catch (e) {
+        console.warn('Error guardando perfil en nube:', e);
+      }
+    }
+
+    async function loadUserRecordFromCloud(email) {
+      if (!cloudReady || !cloudDb || !cloudAuth?.currentUser || !email) return null;
+      try {
+        const safeKey = email.replace(/[^a-zA-Z0-9]/g, '_');
+        const ref = doc(cloudDb, 'artifacts', cloudAppId, 'public', 'data', 'user_profiles', safeKey);
+        const snap = await getDoc(ref);
+        if (snap.exists()) {
+          const data = snap.data();
+          return {
+            cart: data.cart ? JSON.parse(data.cart) : [],
+            orders: data.orders ? JSON.parse(data.orders) : []
+          };
+        }
+      } catch (e) {}
+      return null;
+    }
+
+    async function saveReviewToCloud(reviewObj) {
+      if (!cloudReady || !cloudDb || !cloudAuth?.currentUser) return;
+      try {
+        const id = 'rev_' + Date.now();
+        const ref = doc(cloudDb, 'artifacts', cloudAppId, 'public', 'data', 'reviews', id);
+        await setDoc(ref, reviewObj);
+      } catch (e) {}
+    }
+
+    // Exponer helpers al ámbito global para la UI
+    window.MedicDB = {
+      getLocalDB,
+      saveLocalDB,
+      syncUserRecordToCloud,
+      loadUserRecordFromCloud,
+      saveReviewToCloud
+    };
+
+    initCloudDatabase();
+  </script>
+
+  <script>
+    /* ============================================================================
+       1. TELEMETRÍA EN VIVO DEL HERO WATCH
+    ============================================================================ */
+<!-- ... existing code ... -->
+    function selectCondition(id) {
+      activeConditionId = id;
+      renderConditionSimulator();
+    }
+
+    /* ============================================================================
+       2B. COMPARATIVA INTERACTIVA DE RIESGOS SIN PREVENCIÓN VS. CON PREVENCIÓN
+    ============================================================================ */
+    let preventionCompareMode = 'without';
+
+    function setPreventionCompare(mode) {
+      preventionCompareMode = mode;
+      const btnWithout = document.getElementById('btn-comp-without');
+      const btnWith = document.getElementById('btn-comp-with');
+
+      if (mode === 'without') {
+        btnWithout.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-500 text-white transition';
+        btnWith.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition';
+      } else {
+        btnWith.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-med-emerald text-med-dark transition';
+        btnWithout.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition';
+      }
+      renderPreventionCompare();
+    }
+
+    function renderPreventionCompare() {
+      const panel = document.getElementById('prevention-compare-panel');
+      if (!panel) return;
+
+      if (preventionCompareMode === 'without') {
+        panel.innerHTML = `
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 text-xs font-bold">Escenario 1: Chequeos aislados una vez al año</span>
+            <h4 class="text-xl sm:text-2xl font-extrabold text-white">Puntos ciegos durante el 99.9% del año</h4>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Un electrocardiograma puntual de 10 segundos en consulta rara vez captura una arritmia intermitente o una caída de oxígeno que solo ocurre a las 3:00 AM. El paciente solo acude al médico cuando el daño ya es sintomático.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div class="bg-rose-950/40 border border-rose-500/30 p-3.5 rounded-2xl text-xs text-rose-100">
+                <strong class="block text-rose-300 mb-1">❌ Sin historial basal</strong>
+                El médico no tiene referencia de cuál era tu pulso o temperatura normal semanas atrás.
+              </div>
+              <div class="bg-rose-950/40 border border-rose-500/30 p-3.5 rounded-2xl text-xs text-rose-100">
+                <strong class="block text-rose-300 mb-1">❌ Atención de urgencia</strong>
+                Mayor probabilidad de hospitalización por eventos cardiovasculares no prevenidos.
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-slate-900 rounded-2xl p-5 border border-rose-500/30 space-y-3">
+            <p class="text-xs font-mono text-rose-400 uppercase">Indicador de Vulnerabilidad</p>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Detección de eventos nocturnos</span><span class="text-rose-400 font-bold">5%</span></div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-rose-500 w-[5%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Anticipación a procesos febriles</span><span class="text-rose-400 font-bold">0 horas</span></div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-rose-500 w-[4%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Trazabilidad clínica para tu médico</span><span class="text-rose-400 font-bold">Muy Baja</span></div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-rose-500 w-[12%]"></div></div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else {
+        panel.innerHTML = `
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">Escenario 2: Monitoreo Biomédico Continuo 24/7</span>
+            <h4 class="text-xl sm:text-2xl font-extrabold text-white">Vigilancia silenciosa mientras vives y duermes</h4>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Medic WATCH registra más de 86,400 puntos de datos fisiológicos al día. Cuando detecta una desviación sostenida en tu ritmo cardíaco, oxigenación o temperatura, te avisa al instante y genera un informe listo para tu especialista.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div class="bg-emerald-950/40 border border-emerald-500/30 p-3.5 rounded-2xl text-xs text-emerald-100">
+                <strong class="block text-emerald-300 mb-1">✅ Línea base personalizada</strong>
+                La IA aprende tus valores normales y distingue el ejercicio real de una anomalía.
+              </div>
+              <div class="bg-emerald-950/40 border border-emerald-500/30 p-3.5 rounded-2xl text-xs text-emerald-100">
+                <strong class="block text-emerald-300 mb-1">✅ Consulta médica con datos</strong>
+                Llega a consulta con trazados ECG y tendencias de 30 días en PDF.
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-slate-900 rounded-2xl p-5 border border-emerald-500/30 space-y-3">
+            <p class="text-xs font-mono text-med-emerald uppercase">Cobertura Preventiva Activa</p>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Detección de eventos nocturnos</span><span class="text-med-emerald font-bold">98%</span></div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-med-emerald w-[98%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Anticipación a procesos febriles</span><span class="text-med-emerald font-bold">Hasta 48h antes</span></div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-med-emerald w-[92%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Trazabilidad clínica para tu médico</span><span class="text-med-emerald font-bold">Completa (PDF/ECG)</span></div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-med-emerald w-[96%]"></div></div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    /* ============================================================================
+       3. ESTUDIO INTERACTIVO DE GALERÍA Y RENDERIZADO SVG DEL RELOJ
+    ============================================================================ */
+<!-- ... existing code ... -->
+    /* ============================================================================
+       4. CONFIGURADOR DE COMPRA, AUTENTICACIÓN Y BASE DE DATOS PERSISTENTE
+    ============================================================================ */
+    let shopConfig = {
+      edition: 'pro',
+      basePrice: 379,
+      size: '45mm',
+      strap: 'Silicona Médica',
+      strapPrice: 0,
+      cloudIA: false
+    };
+
+    let currentUser = null;
+    let cartItems = [];
+    let userOrders = [];
+
+    function getActiveStorageKey() {
+      return currentUser ? currentUser.email : 'guest_session';
+    }
+
+    function persistSessionAndCart() {
+      if (!window.MedicDB) return;
+      const db = window.MedicDB.getLocalDB();
+      const key = getActiveStorageKey();
+      db.currentUserEmail = currentUser ? currentUser.email : null;
+      db.cartsByUser[key] = cartItems;
+      if (currentUser) {
+        db.ordersByUser[currentUser.email] = userOrders;
+        // Actualizar datos del usuario en la tabla users
+        const idx = db.users.findIndex(u => u.email === currentUser.email);
+        if (idx >= 0) db.users[idx] = currentUser;
+        window.MedicDB.syncUserRecordToCloud(currentUser, cartItems, userOrders);
+      }
+      window.MedicDB.saveLocalDB(db);
+    }
+
+    async function hydrateAppFromDatabase() {
+      if (!window.MedicDB) return;
+      const db = window.MedicDB.getLocalDB();
+      if (db.currentUserEmail) {
+        const found = db.users.find(u => u.email === db.currentUserEmail);
+        if (found) {
+          currentUser = found;
+          cartItems = db.cartsByUser[currentUser.email] || [];
+          userOrders = db.ordersByUser[currentUser.email] || [];
+
+          // Intentar sincronizar también con nube si está disponible
+          const cloudData = await window.MedicDB.loadUserRecordFromCloud(currentUser.email);
+          if (cloudData) {
+            if (cloudData.cart.length > 0) cartItems = cloudData.cart;
+            if (cloudData.orders.length > 0) userOrders = cloudData.orders;
+          }
+        }
+      } else {
+        currentUser = null;
+        cartItems = db.cartsByUser['guest_session'] || [];
+        userOrders = [];
+      }
+
+      if (db.customReviews && db.customReviews.length > 0) {
+        reviewsData = [...db.customReviews, ...reviewsData];
+      }
+
+      renderAuthNavbar();
+      updateCartBadge();
+      renderReviews();
+    }
+
+    function renderAuthNavbar() {
+      const container = document.getElementById('auth-nav-container');
+      if (!container) return;
+
+      if (!currentUser) {
+        container.innerHTML = `
+          <button onclick="openAuthModal('login')" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-200 hover:bg-slate-800 border border-slate-700/80 transition">
+            Iniciar Sesión
+          </button>
+          <button onclick="openAuthModal('register')" class="hidden sm:inline-flex px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 hover:bg-slate-700 text-med-cyanLight border border-cyan-500/30 transition">
+            Registrarse
+          </button>
+        `;
+      } else {
+        const initials = currentUser.name
+          .split(' ')
+          .map(n => n[0])
+          .slice(0, 2)
+          .join('')
+          .toUpperCase();
+        container.innerHTML = `
+          <button onclick="openProfileModal()" class="flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-cyan-500/40 transition" title="Ver mi perfil e historial de pedidos">
+            <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-med-cyan to-blue-600 text-med-dark font-extrabold text-xs flex items-center justify-center">${initials}</span>
+            <span class="text-xs font-bold text-white max-w-[90px] truncate">${currentUser.name.split(' ')[0]}</span>
+          </button>
+          <button onclick="logoutUser()" class="p-2 rounded-xl text-slate-400 hover:text-rose-400 hover:bg-slate-800 transition" title="Cerrar sesión">
+            <i class="fa-solid fa-right-from-bracket text-sm"></i>
+          </button>
+        `;
+      }
+    }
+
+    function openAuthModal(defaultTab = 'login') {
+      const modal = document.getElementById('auth-modal');
+      modal.classList.remove('hidden');
+      renderAuthModalTab(defaultTab);
+    }
+
+    function closeAuthModal() {
+      document.getElementById('auth-modal').classList.add('hidden');
+    }
+
+    function renderAuthModalTab(tab) {
+      const content = document.getElementById('auth-modal-content');
+      content.innerHTML = `
+        <div class="flex items-center justify-between mb-5">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-med-cyan/15 text-cyan-700 flex items-center justify-center">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <div>
+              <h3 class="font-extrabold text-lg text-slate-900">Portal Paciente Medic WATCH</h3>
+              <p class="text-[11px] text-slate-500">Tu sesión, carrito y pedidos se guardan automáticamente</p>
+            </div>
+          </div>
+          <button onclick="closeAuthModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold">✕</button>
+        </div>
+
+        <!-- Selector de Pestañas Login / Registro -->
+        <div class="grid grid-cols-2 bg-slate-100 p-1 rounded-2xl mb-6">
+          <button onclick="renderAuthModalTab('login')" class="py-2 rounded-xl text-xs sm:text-sm font-extrabold transition ${tab === 'login' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-800'}">
+            Iniciar Sesión
+          </button>
+          <button onclick="renderAuthModalTab('register')" class="py-2 rounded-xl text-xs sm:text-sm font-extrabold transition ${tab === 'register' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-800'}">
+            Crear Cuenta
+          </button>
+        </div>
+
+        ${tab === 'login' ? `
+          <form onsubmit="handleLoginSubmit(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Correo electrónico</label>
+              <input type="email" id="login-email" required placeholder="tu.correo@ejemplo.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Contraseña</label>
+              <input type="password" id="login-password" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+            </div>
+            <div id="auth-error-msg" class="hidden text-xs font-bold text-rose-600 bg-rose-50 border border-rose-200 p-3 rounded-xl"></div>
+            <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-med-cyan to-blue-600 text-white font-extrabold text-sm shadow-glow-cyan transition">
+              Entrar a mi Cuenta
+            </button>
+            <div class="pt-2 text-center">
+              <button type="button" onclick="loginWithDemoAccount()" class="text-xs font-bold text-cyan-700 hover:underline">
+                ⚡ Entrar con Cuenta Demo Instantánea
+              </button>
+            </div>
+          </form>
+        ` : `
+          <form onsubmit="handleRegisterSubmit(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Nombre y Apellidos</label>
+              <input type="text" id="reg-name" required placeholder="Ej. Alejandro Navarro" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Correo electrónico</label>
+              <input type="email" id="reg-email" required placeholder="alejandro@ejemplo.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Contraseña (mín. 4 caracteres)</label>
+                <input type="password" id="reg-password" minlength="4" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Objetivo de Salud</label>
+                <select id="reg-health-profile" class="w-full px-3 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:border-med-cyan focus:outline-none">
+                  <option value="Prevención Cardiovascular">Prevención Cardiovascular</option>
+                  <option value="Control del Sueño y SpO₂">Control del Sueño y SpO₂</option>
+                  <option value="Rendimiento Deportivo">Rendimiento Deportivo</option>
+                  <option value="Bienestar General">Bienestar General</option>
+                </select>
+              </div>
+            </div>
+            <div id="auth-error-msg" class="hidden text-xs font-bold text-rose-600 bg-rose-50 border border-rose-200 p-3 rounded-xl"></div>
+            <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-med-cyan to-blue-600 text-white font-extrabold text-sm shadow-glow-cyan transition">
+              Crear Cuenta y Guardar Datos
+            </button>
+          </form>
+        `}
+      `;
+    }
+
+    async function handleRegisterSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('reg-name').value.trim();
+      const email = document.getElementById('reg-email').value.trim().toLowerCase();
+      const password = document.getElementById('reg-password').value;
+      const healthProfile = document.getElementById('reg-health-profile').value;
+      const errBox = document.getElementById('auth-error-msg');
+
+      const db = window.MedicDB.getLocalDB();
+      if (db.users.some(u => u.email === email)) {
+        errBox.textContent = 'Este correo ya está registrado. Inicia sesión o usa otro correo.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      const newUser = {
+        id: 'usr_' + Date.now(),
+        name,
+        email,
+        password,
+        healthProfile,
+        createdAt: new Date().toLocaleDateString('es-ES')
+      };
+
+      // Transferir artículos que tuviera en el carrito invitado a su nueva cuenta
+      const guestCart = db.cartsByUser['guest_session'] || [];
+      db.users.push(newUser);
+      db.currentUserEmail = newUser.email;
+      db.cartsByUser[newUser.email] = [...guestCart];
+      db.cartsByUser['guest_session'] = [];
+      db.ordersByUser[newUser.email] = [];
+      window.MedicDB.saveLocalDB(db);
+
+      currentUser = newUser;
+      cartItems = db.cartsByUser[newUser.email];
+      userOrders = [];
+
+      await window.MedicDB.syncUserRecordToCloud(currentUser, cartItems, userOrders);
+      renderAuthNavbar();
+      updateCartBadge();
+      closeAuthModal();
+      showToast(`¡Bienvenido, ${name}! Tu cuenta y carrito están sincronizados.`);
+    }
+
+    async function handleLoginSubmit(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim().toLowerCase();
+      const password = document.getElementById('login-password').value;
+      const errBox = document.getElementById('auth-error-msg');
+
+      const db = window.MedicDB.getLocalDB();
+      const found = db.users.find(u => u.email === email && u.password === password);
+
+      if (!found) {
+        errBox.textContent = 'Correo o contraseña incorrectos. Si aún no tienes cuenta, regístrate en la pestaña "Crear Cuenta".';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      // Fusionar carrito invitado si agregó algo antes de iniciar sesión
+      const guestCart = db.cartsByUser['guest_session'] || [];
+      const savedUserCart = db.cartsByUser[found.email] || [];
+      const mergedCart = [...savedUserCart, ...guestCart];
+
+      db.currentUserEmail = found.email;
+      db.cartsByUser[found.email] = mergedCart;
+      db.cartsByUser['guest_session'] = [];
+      window.MedicDB.saveLocalDB(db);
+
+      currentUser = found;
+      cartItems = mergedCart;
+      userOrders = db.ordersByUser[found.email] || [];
+
+      const cloudData = await window.MedicDB.loadUserRecordFromCloud(found.email);
+      if (cloudData) {
+        if (cloudData.orders.length > userOrders.length) userOrders = cloudData.orders;
+      }
+
+      persistSessionAndCart();
+      renderAuthNavbar();
+      updateCartBadge();
+      closeAuthModal();
+      showToast(`Sesión iniciada como ${found.name}`);
+    }
+
+    async function loginWithDemoAccount() {
+      const demoEmail = 'paciente.demo@medicwatch.es';
+      const db = window.MedicDB.getLocalDB();
+      let demoUser = db.users.find(u => u.email === demoEmail);
+
+      if (!demoUser) {
+        demoUser = {
+          id: 'usr_demo',
+          name: 'Marta Soler (Demo)',
+          email: demoEmail,
+          password: 'demo',
+          healthProfile: 'Prevención Cardiovascular',
+          createdAt: new Date().toLocaleDateString('es-ES')
+        };
+        db.users.push(demoUser);
+      }
+
+      const guestCart = db.cartsByUser['guest_session'] || [];
+      const savedCart = db.cartsByUser[demoEmail] || [];
+      db.currentUserEmail = demoEmail;
+      db.cartsByUser[demoEmail] = [...savedCart, ...guestCart];
+      db.cartsByUser['guest_session'] = [];
+      window.MedicDB.saveLocalDB(db);
+
+      currentUser = demoUser;
+      cartItems = db.cartsByUser[demoEmail];
+      userOrders = db.ordersByUser[demoEmail] || [];
+
+      persistSessionAndCart();
+      renderAuthNavbar();
+      updateCartBadge();
+      closeAuthModal();
+      showToast('Sesión Demo iniciada. Tu carrito y pedidos se guardarán.');
+    }
+
+    function logoutUser() {
+      const db = window.MedicDB.getLocalDB();
+      db.currentUserEmail = null;
+      window.MedicDB.saveLocalDB(db);
+
+      currentUser = null;
+      cartItems = db.cartsByUser['guest_session'] || [];
+      userOrders = [];
+
+      renderAuthNavbar();
+      updateCartBadge();
+      closeAuthModal();
+      showToast('Has cerrado sesión correctamente');
+    }
+
+    function openProfileModal() {
+      if (!currentUser) {
+        openAuthModal('login');
+        return;
+      }
+      const modal = document.getElementById('auth-modal');
+      const content = document.getElementById('auth-modal-content');
+      modal.classList.remove('hidden');
+
+      content.innerHTML = `
+        <div class="flex items-center justify-between mb-5">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-700 font-bold">Perfil Verificado en Base de Datos</span>
+            <h3 class="font-extrabold text-xl text-slate-900">${currentUser.name}</h3>
+            <p class="text-xs text-slate-500">${currentUser.email} • Enfoque: ${currentUser.healthProfile}</p>
+          </div>
+          <button onclick="closeAuthModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold">✕</button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 mb-6">
+          <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+            <span class="text-[11px] text-slate-500 block">Artículos en Carrito</span>
+            <span class="font-mono font-bold text-lg text-slate-900">${cartItems.length}</span>
+          </div>
+          <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+            <span class="text-[11px] text-slate-500 block">Pedidos Realizados</span>
+            <span class="font-mono font-bold text-lg text-emerald-700">${userOrders.length}</span>
+          </div>
+        </div>
+
+        <div class="space-y-3 mb-6">
+          <h4 class="font-bold text-sm text-slate-900">📦 Historial de Pedidos Guardados</h4>
+          ${userOrders.length === 0 ? `
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs text-slate-500 text-center">
+              Aún no has completado ningún pedido con esta cuenta.
+            </div>
+          ` : `
+            <div class="space-y-2.5 max-h-52 overflow-y-auto">
+              ${userOrders.map(ord => `
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs">
+                  <div class="flex items-center justify-between font-bold text-slate-900 mb-1">
+                    <span class="font-mono text-cyan-700">${ord.orderNum}</span>
+                    <span>${ord.total} €</span>
+                  </div>
+                  <p class="text-slate-600">${ord.summary}</p>
+                  <span class="text-[10px] text-emerald-700 font-semibold block mt-1">✓ Confirmado el ${ord.date}</span>
+                </div>
+              `).join('')}
+            </div>
+          `}
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-3 border-t border-slate-200">
+          <button onclick="closeAuthModal(); openCartModal();" class="px-4 py-2.5 rounded-xl bg-med-cyan text-med-dark font-bold text-xs">
+            Ver Mi Carrito (${cartItems.length})
+          </button>
+          <button onclick="logoutUser()" class="px-4 py-2.5 rounded-xl bg-rose-50 text-rose-600 hover:bg-rose-100 font-bold text-xs">
+            Cerrar Sesión
+          </button>
+        </div>
+      `;
+    }
+
+    function selectEdition(ed) {
+<!-- ... existing code ... -->
+    function addToCartAndOpen() {
+      const total = shopConfig.basePrice + shopConfig.strapPrice + (shopConfig.cloudIA ? 49 : 0);
+      const itemTitle = shopConfig.edition === 'pro' ? 'Medic WATCH Pro Clínica' : 'Medic WATCH Core';
+      cartItems.push({
+        id: Date.now(),
+        title: itemTitle,
+        details: `${shopConfig.size} • Correa ${shopConfig.strap}${shopConfig.cloudIA ? ' + Medic Cloud IA' : ''}`,
+        price: total
+      });
+      persistSessionAndCart();
+      updateCartBadge();
+      openCartModal();
+    }
+
+    function updateCartBadge() {
+      const badge = document.getElementById('nav-cart-badge');
+      if (cartItems.length > 0) {
+        badge.textContent = cartItems.length;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function openCartModal() {
+      const modal = document.getElementById('cart-modal');
+      const content = document.getElementById('cart-modal-content');
+      modal.classList.remove('hidden');
+
+      if (cartItems.length === 0) {
+        content.innerHTML = `
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-extrabold text-xl text-slate-900">Tu Bolsa de Compra</h3>
+            <button onclick="closeCartModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold">✕</button>
+          </div>
+          <div class="text-center py-8 space-y-3">
+            <div class="text-4xl">⌚</div>
+            <p class="text-slate-600 text-sm">Tu carrito está vacío. Configura tu Medic WATCH para comenzar.</p>
+            <button onclick="closeCartModal()" class="px-5 py-2.5 rounded-xl bg-med-cyan text-med-dark font-bold text-sm">Ir al Configurador</button>
+          </div>
+        `;
+        return;
+      }
+
+      const sum = cartItems.reduce((acc, i) => acc + i.price, 0);
+      const defaultName = currentUser ? currentUser.name : '';
+      const defaultEmail = currentUser ? currentUser.email : '';
+
+      content.innerHTML = `
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h3 class="font-extrabold text-xl text-slate-900">Resumen de Pedido (${cartItems.length})</h3>
+            <p class="text-[11px] text-emerald-700 font-semibold">
+              <i class="fa-solid fa-database mr-1"></i>${currentUser ? `Guardado en la cuenta de ${currentUser.name}` : 'Guardado localmente (Inicia sesión para vincularlo a tu cuenta)'}
+            </p>
+          </div>
+          <button onclick="closeCartModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold">✕</button>
+        </div>
+        <div class="space-y-3 max-h-56 overflow-y-auto mb-5">
+          ${cartItems.map(item => `
+            <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <p class="font-bold text-sm text-slate-900">${item.title}</p>
+                <p class="text-xs text-slate-500">${item.details}</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="font-mono font-bold text-sm text-slate-900">${item.price} €</span>
+                <button onclick="removeCartItem(${item.id})" class="text-xs text-rose-500 hover:text-rose-700 font-bold">Eliminar</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="border-t border-slate-200 pt-4 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-bold text-slate-600">Total (Envío Exprés Gratis):</span>
+            <span class="font-mono text-2xl font-extrabold text-slate-900">${sum} €</span>
+          </div>
+          <form onsubmit="completeSimulatedCheckout(event)" class="space-y-3">
+            <input type="text" required value="${defaultName}" placeholder="Nombre completo de entrega" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+            <input type="email" required value="${defaultEmail}" placeholder="Correo electrónico para factura y seguimiento" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-med-cyan focus:outline-none">
+            <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-med-cyan to-blue-600 text-white font-extrabold text-sm shadow-glow-cyan transition">
+              Confirmar Pedido Ahora — ${sum} €
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    function removeCartItem(id) {
+      cartItems = cartItems.filter(i => i.id !== id);
+      persistSessionAndCart();
+      updateCartBadge();
+      openCartModal();
+    }
+
+    function closeCartModal() {
+      document.getElementById('cart-modal').classList.add('hidden');
+    }
+
+    function completeSimulatedCheckout(e) {
+      e.preventDefault();
+      const orderNum = 'MW-' + Math.floor(100000 + Math.random() * 900000);
+      const sum = cartItems.reduce((acc, i) => acc + i.price, 0);
+      const summary = cartItems.map(i => i.title).join(', ');
+
+      if (currentUser) {
+        userOrders.unshift({
+          orderNum,
+          total: sum,
+          summary,
+          date: new Date().toLocaleDateString('es-ES')
+        });
+      }
+
+      cartItems = [];
+      persistSessionAndCart();
+      updateCartBadge();
+
+      document.getElementById('cart-modal-content').innerHTML = `
+        <div class="text-center py-6 space-y-4">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-med-emerald flex items-center justify-center text-3xl mx-auto">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h3 class="text-2xl font-extrabold text-slate-900">¡Pedido Confirmado!</h3>
+          <p class="text-sm text-slate-600">Tu referencia de envío clínico es <span class="font-mono font-bold text-slate-900">${orderNum}</span>. ${currentUser ? 'El pedido ha quedado guardado en tu historial de cuenta.' : 'Recibirás tu Medic WATCH en 24/48 horas.'}</p>
+          <button onclick="closeCartModal()" class="px-6 py-3 rounded-2xl bg-med-dark text-white font-bold text-sm">Volver a la página</button>
+        </div>
+      `;
+      showToast(`Pedido ${orderNum} registrado correctamente`);
+    }
+
+    /* ============================================================================
+       5. SISTEMA DE RESEÑAS VERIFICADAS Y PUBLICACIÓN INTERACTIVA
+    ============================================================================ */
+<!-- ... existing code ... -->
+    function submitNewReview(e) {
+      e.preventDefault();
+      const name = document.getElementById('rev-name').value.trim();
+      const role = document.getElementById('rev-role').value;
+      const stars = parseInt(document.getElementById('rev-stars').value, 10);
+      const title = document.getElementById('rev-title').value.trim();
+      const text = document.getElementById('rev-text').value.trim();
+
+      const roleLabels = {
+        paciente: 'Paciente / Uso Preventivo',
+        medico: 'Profesional Sanitario',
+        deportista: 'Deportista'
+      };
+
+      const newRev = {
+        name,
+        role,
+        roleLabel: roleLabels[role],
+        stars,
+        title,
+        text,
+        date: 'Ahora mismo'
+      };
+
+      reviewsData.unshift(newRev);
+
+      if (window.MedicDB) {
+        const db = window.MedicDB.getLocalDB();
+        db.customReviews.unshift(newRev);
+        window.MedicDB.saveLocalDB(db);
+        window.MedicDB.saveReviewToCloud(newRev);
+      }
+
+      e.target.reset();
+      toggleReviewForm();
+      filterReviews('all');
+      showToast('¡Gracias! Tu reseña ha sido guardada y publicada');
+    }
+
+    window.mergeCloudReviews = function(cloudList) {
+      const existingTitles = new Set(reviewsData.map(r => r.title + r.name));
+      let added = false;
+      cloudList.forEach(item => {
+        if (!existingTitles.has(item.title + item.name)) {
+          reviewsData.unshift(item);
+          added = true;
+        }
+      });
+      if (added) renderReviews();
+    };
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const toast = document.createElement('div');
+      toast.className = 'bg-med-dark text-white border border-cyan-500/40 px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-bold flex items-center gap-2';
+      toast.innerHTML = `<i class="fa-solid fa-circle-check text-med-emerald"></i><span>${msg}</span>`;
+      box.appendChild(toast);
+      setTimeout(() => toast.remove(), 3200);
+    }
+
+    /* Inicialización al cargar la página */
+    window.onload = function () {
+      renderConditionSimulator();
+      renderPreventionCompare();
+      renderStudioWatch();
+      updateShopSummary();
+      renderReviews();
+      hydrateAppFromDatabase();
+    };
+  </script>
+</body>
+</html>
